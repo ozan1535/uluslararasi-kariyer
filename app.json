@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Uluslararası Kariyer",
+    "slug": "uluslararasi-kariyer",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/splash-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/splash-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.ozanbilgic.uluslararasikariyer"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "33d8d916-ed6f-4820-94b6-9dc9b02ebdc3"
+      }
+    }
+  }
+}

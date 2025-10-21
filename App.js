@@ -1,10 +1,16 @@
 import { WebView } from "react-native-webview";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { StyleSheet } from "react-native";
 import Constants from "expo-constants";
+import * as NavigationBar from "expo-navigation-bar";
 
 export default function App() {
   const webviewRef = useRef(null);
+
+  useEffect(() => {
+    NavigationBar.setVisibilityAsync("hidden");
+    NavigationBar.setVisibilityAsync("immersive");
+  }, []);
 
   return (
     <WebView
